@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тонна — прототип главной (рабочий вариант)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.dataset.palette=new URLSearchParams(location.search).get("p")||"b";</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="Тонна — на главную">
+      <span class="wordmark">Тонна</span>
+    </a>
+    <nav class="topnav">
+      <a href="usluga-vyvoz-snega.html">Снег</a>
+      <a href="#asphalt">Асфальт</a>
+      <a href="#fleet">Техника</a>
+      <a href="#geo">География</a>
+      <a href="#request">Контакты</a>
+    </nav>
+    <div class="right">
+      <a class="phone" href="tel:+79681122304">+7 (968) 112-23-04</a>
+      <a class="btn sm" href="#request">Рассчитать</a>
+    </div>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero" id="snow">
+  <div class="wrap">
+    <div class="kicker mono"><span class="dot"></span>Санкт-Петербург, все районы</div>
+    <div class="hero-grid">
+      <div>
+        <h1>Снег убираем.<br><span class="thin">Асфальт кладём.</span></h1>
+        <p class="lead">Расчистка и вывоз снега, асфальтирование и ремонт покрытия. Дворы, парковки, подъездные пути.</p>
+      </div>
+      <div class="hero-side">
+        <p>Посчитаем по фото и адресу — без выезда и без «от» в три экрана.</p>
+        <a class="phone" href="tel:+79681122304">+7 (968) 112-23-04</a><br>
+        <a class="btn ghost sm" href="#request">Приложить фото</a>
+      </div>
+    </div>
+
+    <div class="doors">
+      <article class="door winter">
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="body">
+          <div class="mono muted" style="margin-bottom:12px">01 / зима</div>
+          <h2>Снег</h2>
+          <ul>
+            <li>Дворы и парковки <span>→</span></li>
+            <li>Погрузка и вывоз <span>→</span></li>
+            <li>Посыпка территорий <span>→</span></li>
+          </ul>
+          <a class="go" href="usluga-vyvoz-snega.html">Смотреть услугу <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="door" id="asphalt">
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="body">
+          <div class="mono muted" style="margin-bottom:12px">02 / лето</div>
+          <h2>Асфальт</h2>
+          <ul>
+            <li>Асфальтирование <span>→</span></li>
+            <li>Ремонт покрытия <span>→</span></li>
+            <li>Основание и уплотнение <span>→</span></li>
+          </ul>
+          <a class="go" href="#request">Смотреть услугу <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="door-note mono muted">временные изображения, сток на сайте запрещён</p>
+  </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Ещё три работы</h2>
+      <p>Что обычно идёт вместе со снегом и асфальтом: подготовка площадки, вывоз, планировка.</p>
+    </div>
+    <div class="svc-rows">
+      <a class="svc-row" href="#">
+        <span class="num">03</span>
+        <h3>Ремонт асфальта</h3>
+        <p>Ямы, трещины, локальные участки</p>
+        <span class="arr" aria-hidden="true">↗</span>
+      </a>
+      <a class="svc-row" href="#">
+        <span class="num">04</span>
+        <h3>Вывоз грунта и мусора</h3>
+        <p>С участков и после работ</p>
+        <span class="arr" aria-hidden="true">↗</span>
+      </a>
+      <a class="svc-row" href="#">
+        <span class="num">05</span>
+        <h3>Планировка территорий</h3>
+        <p>Подготовка площадок, уплотнение грунта</p>
+        <span class="arr" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Как проходит заявка</h2>
+      <p>Четыре шага. Ни один не требует звонка «уточнить прайс».</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Заявка</h3><p>Услуга, район и фото объекта. Фото важнее описания.</p></div>
+      <div class="step"><span class="n">02</span><h3>Расчёт</h3><p>Называем стоимость и срок до выезда, а не после.</p></div>
+      <div class="step"><span class="n">03</span><h3>Работа</h3><p>Техника на объекте, график согласован заранее.</p></div>
+      <div class="step"><span class="n">04</span><h3>Сдача</h3><p>Показываем результат, убираем за собой.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BEFORE / AFTER -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>До и после</h2>
+      <p>Один ракурс, разное время. Фото ждём от заказчика — до съёмки блок в макете на плашках.</p>
+    </div>
+    <div class="ba">
+      <div>
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="capt mono muted">до · объект — уточняется</div>
+      </div>
+      <div>
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="capt mono muted">после · дата — уточняется</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FLEET -->
+<section id="fleet">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Техника</h2>
+      <p>Три машины из ТЗ. Характеристики не публикуем, пока их не подтвердят.</p>
+    </div>
+    <div class="fleet">
+      <article class="car">
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="cb"><h3>Самосвал</h3><p>Вывоз снега и грунта с объекта.</p><div class="spec">характеристики — уточняются</div></div>
+      </article>
+      <article class="car">
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="cb"><h3>Каток</h3><p>Уплотнение асфальта после укладки.</p><div class="spec">характеристики — уточняются</div></div>
+      </article>
+      <article class="car">
+        <div class="ph"><span class="lbl">временное изображение, сток на сайте запрещён</span></div>
+        <div class="cb"><h3>Трактор</h3><p>Расчистка и планировка территории.</p><div class="spec">характеристики — уточняются</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. GEOGRAPHY -->
+<section id="geo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Работаем по всему<br>Санкт-Петербургу</h2>
+      <p>Выезд в любой район города. Список районов — административное деление, а не обещание отдельной страницы под каждый.</p>
+    </div>
+    <div class="geo">
+      <div class="map">
+        <div class="lbl mono">контур города — на этапе вёрстки<br><span style="color:#9A9D9F">карта-заглушка</span></div>
+      </div>
+      <div>
+        <ul class="districts">
+          <li>Адмиралтейский</li><li>Василеостровский</li><li>Выборгский</li>
+          <li>Калининский</li><li>Кировский</li><li>Колпинский</li>
+          <li>Красногвардейский</li><li>Красносельский</li><li>Кронштадтский</li>
+          <li>Курортный</li><li>Московский</li><li>Невский</li>
+          <li>Петроградский</li><li>Петродворцовый</li><li>Приморский</li>
+          <li>Пушкинский</li><li>Фрунзенский</li><li>Центральный</li>
+        </ul>
+        <span class="note">выезд за пределы города — уточняется</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. DOCUMENTS (not published yet) -->
+<section>
+  <div class="wrap">
+    <div style="border:1px dashed #B9B6B0;padding:32px">
+      <div class="mono muted" style="margin-bottom:12px">блок не публикуется до подтверждения</div>
+      <h2 style="font-size:28px;margin-bottom:12px">Документы и договор</h2>
+      <p style="max-width:64ch;color:var(--gray);font-size:16px;margin:0">Появится, когда заказчик подтвердит статус, договор и работу с организациями. Сейчас здесь нет ни одного пункта, чтобы не обещать лишнего.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FORM -->
+<section class="form-block" id="request">
+  <div class="wrap">
+    <div style="" class="form-layout">
+      <div>
+        <h2>Пришлите фото —<br>посчитаем</h2>
+        <p class="lead">Одно фото объекта заменяет десять вопросов. Ответим, уточним задачу и посчитаем стоимость по объекту.</p>
+      </div>
+      <form id="lead-form" class="form-grid" novalidate>
+        <!-- token: заполняется JS вёрстки из GET /api/leads/token. В макете пустой намеренно. -->
+        <input type="hidden" name="token" id="lead-token" value="">
+        <div hidden aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="field full">
+          <label for="svc">Услуга</label>
+          <select id="svc" data-api="service" required>
+            <option value="" disabled selected>Выберите услугу</option>
+            <option value="vyvoz-snega">Вывоз снега</option>
+            <option value="asfaltirovanie">Асфальтирование</option>
+            <option value="remont-asfalta">Ремонт асфальта</option>
+            <option value="vyvoz-grunta">Вывоз грунта и мусора</option>
+            <option value="planirovka">Планировка территорий</option>
+            <option value="other">Другое</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="district">Район</label>
+          <select id="district" data-api="district" required>
+            <option value="">Выберите район</option>
+            <option value="admiralteysky">Адмиралтейский</option>
+            <option value="vasileostrovsky">Василеостровский</option>
+            <option value="vyborgsky">Выборгский</option>
+            <option value="kalininsky">Калининский</option>
+            <option value="kirovsky">Кировский</option>
+            <option value="kolpinsky">Колпинский</option>
+            <option value="krasnogvardeysky">Красногвардейский</option>
+            <option value="krasnoselsky">Красносельский</option>
+            <option value="kronshtadtsky">Кронштадтский</option>
+            <option value="kurortny">Курортный</option>
+            <option value="moskovsky">Московский</option>
+            <option value="nevsky">Невский</option>
+            <option value="petrogradsky">Петроградский</option>
+            <option value="petrodvortsovy">Петродворцовый</option>
+            <option value="primorsky">Приморский</option>
+            <option value="pushkinsky">Пушкинский</option>
+            <option value="frunzensky">Фрунзенский</option>
+            <option value="tsentralny">Центральный</option>
+            <option value="unknown">Не знаю</option>
+          </select>
+          <span class="field-hint">работаем в Санкт-Петербурге</span>
+        </div>
+        <div class="field">
+          <label for="area">Площадь, м²</label>
+          <input id="area" data-api="area_m2" type="text" inputmode="numeric" placeholder="например, 600">
+        </div>
+        <div class="field full">
+          <label for="address">Адрес объекта</label>
+          <input id="address" data-api="address" type="text" placeholder="улица, дом или ориентир — необязательно">
+        </div>
+        <div class="field full">
+          <label for="phone">Телефон</label>
+          <input id="phone" data-api="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <div class="field full">
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" data-api="comment" rows="2" placeholder="Что важно знать: покрытие, въезд, когда нужно"></textarea>
+          <span class="field-hint">без фото опишите объект здесь — минимум пара фраз</span>
+        </div>
+        <div class="field full">
+          <label>Фото объекта</label>
+          <div class="upload">
+            <div><div class="u-t">Перетащите фото или выберите файл</div><div class="u-s">JPEG, PNG или WebP — до 10 МБ, до 5 штук</div></div>
+            <input class="visually-hidden" type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/webp" multiple>
+            <label class="btn ghost sm" for="photos" style="border-color:#4A4E52;color:#fff">Выбрать файл</label>
+          </div>
+        </div>
+        <label class="consent"><input type="checkbox" data-api="consent" required> <span>Согласен на обработку персональных данных — <a class="tbd" href="/politika-konfidencialnosti/" title="текст страницы появится после реквизитов оператора">политика конфиденциальности</a></span></label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Отправить <span class="arr" aria-hidden="true">→</span></button>
+          <span class="mono" style="color:#8E9297">прототип: форма не отправляет данные</span>
+        </div>
+      </form>
+
+      <div id="lead-unavailable" hidden>
+        <div class="mono" style="color:#8E9297;margin-bottom:14px">форма недоступна</div>
+        <h2 style="font-size:32px;color:#fff;margin:0 0 16px">Позвоните —<br>примем задачу</h2>
+        <p class="lead" id="lead-unavailable-text" style="color:#A9ADB1;font-size:16px;margin:0 0 22px;max-width:34ch">Приём заявок через сайт временно недоступен. Позвоните — примем задачу по телефону.</p>
+        <a class="btn" id="lead-unavailable-phone" href="tel:+79681122304">Позвонить: <span class="ph-num">+7 (968) 112-23-04</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="brand" style="margin-bottom:16px"><span class="wordmark">Тонна</span></div>
+        <p class="muted" style="font-size:15px;max-width:32ch;margin:0">Снег, асфальт и благоустройство. Санкт-Петербург, все районы.</p>
+      </div>
+      <div><h4>Услуги</h4><ul><li>Вывоз снега</li><li>Асфальтирование</li><li>Ремонт асфальта</li><li>Вывоз грунта и мусора</li><li>Планировка</li></ul></div>
+      <div><h4>Разделы</h4><ul><li>Техника</li><li>Работы</li><li>О компании</li><li>Контакты</li></ul></div>
+      <div><h4>Связь</h4><ul><li><a href="tel:+79681122304">+7 (968) 112-23-04</a></li><li><a href="https://wa.me/79681122304" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://t.me/vasilisa_mebel" target="_blank" rel="noopener">Telegram</a></li><li><a href="mailto:info.vasilisa.mebel@gmail.com">info.vasilisa.mebel@gmail.com</a></li></ul></div>
+    </div>
+    <div class="f-legal"><span class="nowrap">ИП ________________&nbsp;·</span> <span class="nowrap">ИНН ________________&nbsp;·</span> <span class="nowrap">ОГРНИП ________________</span></div>
+    <div class="f-bottom mono muted">
+      <span>прототип главной · ТОННА</span>
+      <span>не для публикации</span>
+    </div>
+
+    <div class="unapproved">
+      <span class="mono">палитра утверждена: B «Лёд» · решение Владислава, 09.12.2026</span>
+      <div class="sw">
+        <div class="chip active">
+          <div class="row"><i style="background:#0E1114"></i><i style="background:#FFFFFF"></i><i style="background:#8FA9B8"></i><i style="background:#D7DDE1"></i></div>
+          <b>B · Лёд — принята</b><small>почти монохром, холодный акцент. Основа прототипа по умолчанию.</small>
+        </div>
+        <div class="chip">
+          <div class="row"><i style="background:#111315"></i><i style="background:#F4F3F0"></i><i style="background:#FFD11A"></i><i style="background:#DBD9D4"></i></div>
+          <b>A · Сигнал — отклонена</b><small>остаётся в прототипе для сравнения: ?p=a</small>
+        </div>
+        <div class="chip">
+          <div class="row"><i style="background:#191614"></i><i style="background:#F2EDE4"></i><i style="background:#B0522C"></i><i style="background:#DCD3C4"></i></div>
+          <b>C · Медь — отклонена</b><small>остаётся в прототипе для сравнения: ?p=c</small>
+        </div>
+      </div>
+      <div class="tf">
+        <b>Палитра B, токены:</b> --ink #0E1114 · --paper #FFFFFF · --gray #5F666C · --line #D7DDE1 · --accent #8FA9B8 · --cta-bg #FFFFFF (белая кнопка на тёмном блоке формы).<br>
+        <b>Типографика:</b> Unbounded — заголовки, Inter — текст, JetBrains Mono — подписи и цифры. Гибрид; Unbounded только в коротких заголовках.<br>
+        <b>Что не утверждено:</b> шрифты, фото, зона за пределами города.
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+// макет: состояние «формы нет». В бою — по health.ready / reason / contact.configured
+(function(){
+  var q=new URLSearchParams(location.search);
+  if(q.get('form')!=='off') return;
+  document.getElementById('lead-form').style.display='none';
+  var box=document.getElementById('lead-unavailable');
+  box.hidden=false;
+  var layout=document.querySelector('.form-layout');
+  if(layout) layout.classList.add('solo');
+  var reason=q.get('reason')||'no_configured_channel';
+  var texts={
+    no_channel:'Приём заявок через сайт пока не подключён. Позвоните — примем задачу по телефону.',
+    no_configured_channel:'Приём заявок через сайт временно недоступен. Позвоните — примем задачу по телефону.',
+    db_unavailable:'Заявки временно не принимаются. Позвоните — примем задачу по телефону.',
+    unconfigured:'Приём заявок через сайт временно недоступен. Контакты уточняются.'
+  };
+  document.getElementById('lead-unavailable-text').textContent=texts[reason]||texts.no_configured_channel;
+  if(reason==='unconfigured'){ document.getElementById('lead-unavailable-phone').hidden=true; }
+})();
+</script>
+</body>
+</html>
