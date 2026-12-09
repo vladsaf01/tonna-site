@@ -1,18 +1,19 @@
 
 :root{
-  --ink:#111315;
+  /* палитра B «Лёд» — основная и единственная на сайте */
+  --ink:#0E1114;
   --ink-2:#000;
-  --paper:#F4F3F0;
+  --paper:#FFFFFF;
   --white:#FFFFFF;
-  --gray:#6E7276;
-  --line:#DBD9D4;
-  --accent:#FFD11A;
-  --accent-2:#1F4FD8;
-  --accent-ink:#000;
-  --cta-bg:#FFD11A;
-  --cta-ink:#000;
-  --ph:#E6E4DF;
-  --ph-2:#EDEBE6;
+  --gray:#5F666C;
+  --line:#D7DDE1;
+  --accent:#8FA9B8;
+  --accent-2:#0E1114;
+  --accent-ink:#0E1114;
+  --cta-bg:#FFFFFF;
+  --cta-ink:#0E1114;
+  --ph:#E4EAEE;
+  --ph-2:#EEF2F5;
   --err:#B3392E;
   --container:1280px;
   --margin:80px;
@@ -35,7 +36,7 @@ section + section{padding-top:0}
 hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 
 /* ---------- header ---------- */
-header{position:sticky;top:0;z-index:20;background:rgba(244,243,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:32px;height:88px}
 .brand{display:flex;align-items:center;gap:14px;min-width:0}
 .brand .mark{width:22px;height:22px;background:var(--ink);flex:0 0 auto}
@@ -62,7 +63,7 @@ nav.topnav a:hover{border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
 
 /* ---------- hero ---------- */
-.hero{padding:56px 0 80px}
+section.hero{padding:56px 0 80px;background:#EEF1F3}
 .kicker{display:flex;align-items:center;gap:14px;margin-bottom:28px}
 .kicker .dot{width:8px;height:8px;background:var(--ink)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:end}
@@ -161,6 +162,18 @@ h2{font-family:Unbounded,Inter,sans-serif;font-weight:500;font-size:clamp(28px,3
 .form-block .btn{background:var(--accent);color:#000;border-color:var(--accent)}
 .form-block .btn:hover{background:#FFC800}
 
+/* ---------- блок «Позвоните» (вместо формы) ---------- */
+.contact-block{background:var(--ink);color:#fff;padding:112px 0}
+.contact-kicker{color:#8E9297;margin-bottom:24px}
+.contact-block h2{color:#fff}
+.contact-block .lead{color:#A9ADB1;margin-top:16px;max-width:46ch}
+.contact-phone{display:inline-block;margin-top:44px;padding-bottom:8px;font-family:Unbounded,Inter,sans-serif;font-weight:500;font-size:clamp(30px,4.2vw,56px);line-height:1;letter-spacing:-.02em;color:#fff;border-bottom:2px solid var(--accent)}
+.contact-phone:hover{border-bottom-color:#fff}
+.contact-links{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.contact-block .btn.ghost{background:transparent;color:#fff;border-color:#4A4E52}
+.contact-block .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.contact-hours{margin:32px 0 0;color:#A9ADB1;font-size:15px}
+
 /* ---------- footer ---------- */
 footer{padding:96px 0 40px}
 .f-top{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:40px;padding-bottom:64px;border-bottom:1px solid var(--line)}
@@ -244,6 +257,10 @@ footer{padding:96px 0 40px}
   .f-bottom{flex-direction:column;gap:8px}
   /* в две колонки по 147 px длинная почта не помещается — подвал в один столбец */
   .f-top{grid-template-columns:1fr;gap:28px;padding-bottom:40px}
+  .contact-block{padding:64px 0}
+  .contact-phone{margin-top:32px;font-size:30px}
+  .contact-links{margin-top:28px}
+  .contact-links .btn{flex:1 1 140px;justify-content:center}
 }
 
 /* ---------- ПАЛИТРЫ (переключение ?p=a|b|c) ---------- */
@@ -254,7 +271,8 @@ html[data-palette="b"]{
   /* CTA на тёмном блоке формы: чёрное на чёрном не видно, поэтому белый */
   --cta-bg:#FFFFFF; --cta-ink:#0E1114;
 }
-html[data-palette="b"] header{background:rgba(255,255,255,.92)}
+html[data-palette="a"] header{background:rgba(244,243,240,.92)}
+html[data-palette="a"] section.hero,html[data-palette="c"] section.hero{background:transparent}
 html[data-palette="b"] section.hero{background:#EEF1F3}
 html[data-palette="c"]{
   --ink:#191614; --ink-2:#000; --paper:#F2EDE4; --white:#FBF8F2;

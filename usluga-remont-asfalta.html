@@ -1,14 +1,19 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-palette="b">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ремонт асфальта — Тонна</title>
+<meta name="description" content="Ремонт асфальта во дворах, на площадках и подъездных путях: ямы, трещины, отдельные участки. Работаем по всему Санкт-Петербургу, считаем по объекту.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Ремонт асфальта — Тонна">
+<meta property="og:description" content="Ремонт асфальта во дворах, на площадках и подъездных путях: ямы, трещины, отдельные участки. Работаем по всему Санкт-Петербургу, считаем по объекту.">
+<meta property="og:url" content="https://vladsaf01.github.io/tonna-site/usluga-remont-asfalta.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.dataset.palette=new URLSearchParams(location.search).get("p")||"b";</script>
 </head>
 <body>
 
@@ -22,11 +27,11 @@
       <a href="usluga-asfaltirovanie.html">Асфальт</a>
       <a href="index.html#fleet">Техника</a>
       <a href="index.html#geo">География</a>
-      <a href="index.html#request">Контакты</a>
+      <a href="#contacts">Контакты</a>
     </nav>
     <div class="right">
       <a class="phone" href="tel:+79681122304">+7 (968) 112-23-04</a>
-      <a class="btn sm" href="#request">Рассчитать</a>
+      <a class="btn sm" href="tel:+79681122304">Позвонить</a>
     </div>
   </div>
 </header>
@@ -43,7 +48,7 @@
         <h1 class="svc-h1">Ремонт асфальта<span class="thin">ямы, трещины, участки</span></h1>
         <p class="lead">Ямы, трещины, просевшие участки. Разбираемся с повреждением точечно — или меняем участок целиком, если ремонтировать уже нечего.</p>
         <div class="hero-actions">
-          <a class="btn" href="#request">Рассчитать стоимость <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="tel:+79681122304">Позвонить <span class="arr" aria-hidden="true">→</span></a>
           <a class="phone" href="tel:+79681122304">+7 (968) 112-23-04</a>
         </div>
       </div>
@@ -163,93 +168,17 @@
   </div>
 </section>
 
-<!-- 8. Заявка -->
-<section class="form-block" id="request">
+<!-- 8. Связь -->
+<section class="form-block" id="contacts" style="scroll-margin-top:88px">
   <div class="wrap">
-    <div class="form-layout">
-      <div>
-        <h2>Пришлите фото —<br>посчитаем</h2>
-        <p class="lead">Одно фото объекта заменяет десять вопросов. Ответим, уточним задачу и посчитаем стоимость по объекту.</p>
-      </div>
-      <form id="lead-form" class="form-grid" novalidate>
-        <!-- token: заполняется JS вёрстки из GET /api/leads/token. В макете пустой намеренно. -->
-        <input type="hidden" name="token" id="lead-token" value="">
-        <div hidden aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-        <div class="field full">
-          <label for="svc">Услуга</label>
-          <select id="svc" data-api="service" required>
-            <option value="">Выберите услугу</option>
-            <option value="vyvoz-snega">Вывоз снега</option>
-            <option value="asfaltirovanie">Асфальтирование</option>
-            <option value="remont-asfalta" selected>Ремонт асфальта</option>
-            <option value="vyvoz-grunta">Вывоз грунта и мусора</option>
-            <option value="planirovka">Планировка территорий</option>
-            <option value="other">Другое</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="district">Район</label>
-          <select id="district" data-api="district" required>
-            <option value="">Выберите район</option>
-            <option value="admiralteysky">Адмиралтейский</option>
-            <option value="vasileostrovsky">Василеостровский</option>
-            <option value="vyborgsky">Выборгский</option>
-            <option value="kalininsky">Калининский</option>
-            <option value="kirovsky">Кировский</option>
-            <option value="kolpinsky">Колпинский</option>
-            <option value="krasnogvardeysky">Красногвардейский</option>
-            <option value="krasnoselsky">Красносельский</option>
-            <option value="kronshtadtsky">Кронштадтский</option>
-            <option value="kurortny">Курортный</option>
-            <option value="moskovsky">Московский</option>
-            <option value="nevsky">Невский</option>
-            <option value="petrogradsky">Петроградский</option>
-            <option value="petrodvortsovy">Петродворцовый</option>
-            <option value="primorsky">Приморский</option>
-            <option value="pushkinsky">Пушкинский</option>
-            <option value="frunzensky">Фрунзенский</option>
-            <option value="tsentralny">Центральный</option>
-            <option value="unknown">Не знаю</option>
-          </select>
-          <span class="field-hint">работаем в Санкт-Петербурге</span>
-        </div>
-        <div class="field">
-          <label for="area">Площадь, м²</label>
-          <input id="area" data-api="area_m2" type="text" inputmode="numeric" placeholder="например, 600">
-        </div>
-        <div class="field full">
-          <label for="address">Адрес объекта</label>
-          <input id="address" data-api="address" type="text" placeholder="улица, дом или ориентир — необязательно">
-        </div>
-        <div class="field full">
-          <label for="phone">Телефон</label>
-          <input id="phone" data-api="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
-        </div>
-        <div class="field full">
-          <label for="comment">Комментарий</label>
-          <textarea id="comment" data-api="comment" rows="2" placeholder="Что важно знать: покрытие, въезд, когда нужно"></textarea>
-          <span class="field-hint">без фото опишите объект здесь — минимум пара фраз</span>
-        </div>
-        <div class="field full">
-          <label>Фото объекта</label>
-          <div class="upload">
-            <div><div class="u-t">Перетащите фото или выберите файл</div><div class="u-s">JPEG, PNG или WebP — до 10 МБ, до 5 штук</div></div>
-            <input class="visually-hidden" type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/webp" multiple>
-            <label class="btn ghost sm" for="photos" style="border-color:#4A4E52;color:#fff">Выбрать файл</label>
-          </div>
-        </div>
-        <label class="consent"><input type="checkbox" data-api="consent" required> <span>Согласен на обработку персональных данных — <a class="tbd" href="/politika-konfidencialnosti/" title="текст страницы появится после реквизитов оператора">политика конфиденциальности</a></span></label>
-        <div class="form-actions">
-          <button type="submit" class="btn">Отправить <span class="arr" aria-hidden="true">→</span></button>
-          <span class="mono" style="color:#8E9297">прототип: форма не отправляет данные</span>
-        </div>
-      </form>
-
-      <div id="lead-unavailable" hidden>
-        <div class="mono" style="color:#8E9297;margin-bottom:14px">форма недоступна</div>
-        <h2 style="font-size:32px;color:#fff;margin:0 0 16px">Позвоните —<br>примем задачу</h2>
-        <p class="lead" id="lead-unavailable-text" style="color:#A9ADB1;font-size:16px;margin:0 0 22px;max-width:34ch">Приём заявок через сайт временно недоступен. Позвоните — примем задачу по телефону.</p>
-        <a class="btn" id="lead-unavailable-phone" href="tel:+79681122304">Позвонить: <span class="ph-num">+7 (968) 112-23-04</span></a>
+    <div style="max-width:760px">
+      <div class="mono" style="color:#8E9297;margin-bottom:18px">связь</div>
+      <h2>Позвоните —<br>примем задачу</h2>
+      <p class="lead" style="margin-top:16px">Звоните с 9 до 21. Время выезда согласуем по телефону.</p>
+      <a href="tel:+79681122304" style="display:inline-block;margin-top:34px;color:#fff;font-family:Unbounded,Inter,sans-serif;font-weight:500;font-size:clamp(26px,4.2vw,44px);line-height:1.1;letter-spacing:-.02em;border-bottom:2px solid var(--accent);padding-bottom:8px">+7 (968) 112-23-04</a>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:36px">
+        <a class="btn ghost" href="https://wa.me/79681122304">WhatsApp</a>
+        <a class="btn ghost" href="https://t.me/vasilisa_mebel">Telegram</a>
       </div>
     </div>
   </div>
@@ -282,61 +211,11 @@
       <div><h4>Услуги</h4><ul><li>Вывоз снега</li><li>Асфальтирование</li><li>Ремонт асфальта</li><li>Вывоз грунта и мусора</li><li>Планировка</li></ul></div>
       <div><h4>Разделы</h4><ul><li>Техника</li><li>Работы</li><li>О компании</li><li>Контакты</li></ul></div>
       <div><h4>Связь</h4><ul><li><a href="tel:+79681122304" style="border-bottom:1px solid var(--line)">+7 (968) 112-23-04</a></li><li><a href="https://wa.me/79681122304" style="border-bottom:1px solid var(--line)">WhatsApp</a></li>
-<li><a href="https://t.me/vasilisa_mebel" style="border-bottom:1px solid var(--line)">Telegram</a></li><li><a href="mailto:info.vasilisa.mebel@gmail.com" style="border-bottom:1px solid var(--line);overflow-wrap:anywhere">info.vasilisa.mebel@gmail.com</a></li><li class="muted">часы — уточняются</li></ul></div>
-    </div>
-    <div class="mono muted" style="font-size:10px;margin:28px 0 0;overflow-wrap:anywhere">ИП ________________ · ИНН ________________ · ОГРНИП ________________</div>
-
-    <div class="f-bottom mono muted">
-      <span>прототип главной · ТОННА</span>
-      <span>не для публикации</span>
-    </div>
-
-    <div class="unapproved">
-      <span class="mono">палитра утверждена: B «Лёд» · решение Владислава, 09.12.2026</span>
-      <div class="sw">
-        <div class="chip active">
-          <div class="row"><i style="background:#0E1114"></i><i style="background:#FFFFFF"></i><i style="background:#8FA9B8"></i><i style="background:#D7DDE1"></i></div>
-          <b>B · Лёд — принята</b><small>почти монохром, холодный акцент. Основа прототипа по умолчанию.</small>
-        </div>
-        <div class="chip">
-          <div class="row"><i style="background:#111315"></i><i style="background:#F4F3F0"></i><i style="background:#FFD11A"></i><i style="background:#DBD9D4"></i></div>
-          <b>A · Сигнал — отклонена</b><small>остаётся в прототипе для сравнения: ?p=a</small>
-        </div>
-        <div class="chip">
-          <div class="row"><i style="background:#191614"></i><i style="background:#F2EDE4"></i><i style="background:#B0522C"></i><i style="background:#DCD3C4"></i></div>
-          <b>C · Медь — отклонена</b><small>остаётся в прототипе для сравнения: ?p=c</small>
-        </div>
-      </div>
-      <div class="tf">
-        <b>Палитра B, токены:</b> --ink #0E1114 · --paper #FFFFFF · --gray #5F666C · --line #D7DDE1 · --accent #8FA9B8 · --cta-bg #FFFFFF (белая кнопка на тёмном блоке формы).<br>
-        <b>Типографика:</b> Unbounded — заголовки, Inter — текст, JetBrains Mono — подписи и цифры. Гибрид; Unbounded только в коротких заголовках.<br>
-        <b>Что не утверждено:</b> шрифты, канал заявки для формы, фото, зона за пределами города.
-      </div>
+<li><a href="https://t.me/vasilisa_mebel" style="border-bottom:1px solid var(--line)">Telegram</a></li><li><a href="mailto:info.vasilisa.mebel@gmail.com" style="border-bottom:1px solid var(--line);overflow-wrap:anywhere">info.vasilisa.mebel@gmail.com</a></li><li class="muted">звоните с 9 до 21</li></ul></div>
     </div>
   </div>
 </footer>
 
 
-<script>
-// макет: состояние «формы нет». В бою — по health.ready / reason / contact.configured
-(function(){
-  var q=new URLSearchParams(location.search);
-  if(q.get('form')!=='off') return;
-  document.getElementById('lead-form').style.display='none';
-  var box=document.getElementById('lead-unavailable');
-  box.hidden=false;
-  var layout=document.querySelector('.form-layout');
-  if(layout) layout.classList.add('solo');
-  var reason=q.get('reason')||'no_configured_channel';
-  var texts={
-    no_channel:'Приём заявок через сайт пока не подключён. Позвоните — примем задачу по телефону.',
-    no_configured_channel:'Приём заявок через сайт временно недоступен. Позвоните — примем задачу по телефону.',
-    db_unavailable:'Заявки временно не принимаются. Позвоните — примем задачу по телефону.',
-    unconfigured:'Приём заявок через сайт временно недоступен. Контакты уточняются.'
-  };
-  document.getElementById('lead-unavailable-text').textContent=texts[reason]||texts.no_configured_channel;
-  if(reason==='unconfigured'){ document.getElementById('lead-unavailable-phone').hidden=true; }
-})();
-</script>
 </body>
 </html>
